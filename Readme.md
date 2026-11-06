@@ -1,6 +1,6 @@
 # GNNSafe: Out-of-Distribution Detection for Graph Data
 
-The official implementation for ICLR23 paper "Energy-based Out-of-Distribution Detection for Graph Neural Networks"
+The official implementation for ICLR2023 paper "Energy-based Out-of-Distribution Detection for Graph Neural Networks"
 
 ## What's news
 
